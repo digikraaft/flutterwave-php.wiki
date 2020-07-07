@@ -5,7 +5,7 @@
 * `list(string $country): Array|Object`
 * `resolveAccountNumber(array $params): Array|Object`
 * `resolveBvn(string $bvn): Array|Object`
-* `resolveCardBvn(string $bvn): Array|Object`
+* `resolveCardBin(string $bin): Array|Object`
 
 ## Beneficiary
 * `create(array $params): Array|Object`
