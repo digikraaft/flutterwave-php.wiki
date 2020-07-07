@@ -139,4 +139,4 @@ Please see [CHANGELOG](CHANGELOG.md) for more information on what has changed re
 Contributions are welcome! Please see [CONTRIBUTING](CONTRIBUTING.md) for details.
 
 ## Next - API Reference
-For detailed documentation, check the wiki page [here](../../wiki)
+For detailed documentation, check the wiki page [here](../../wiki/Api-Reference)
